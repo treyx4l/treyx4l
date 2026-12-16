@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- REPLACE THE SRC BELOW WITH YOUR BANNER IMAGE PATH OR URL -->
-  <img src="dq1" alt="Sxmuel Voight Banner" width="100%" />
+  <img src="dq.jpeg" alt="Sxmuel Voight Banner" width="100%" />
 
   <!-- BLOOD DRIP HEADER SVG -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8a0303&height=120§ion=header&text=ꜱxᴍᴜᴇʟ%20ᴠᴏɪɢʜᴛ&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
@@ -9,7 +9,7 @@
 
   <!-- ANIMATED TYPING BIO -->
   <a href="https://portfolio-page-nu-sable.vercel.app/">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=3000&pause=1000&color=B30000&center=true&vCenter=true&width=600&lines=I+am+the+grim+reaper;Freelance+Architect+%7C+Solo+Builder;Code+Forged+in+the+Shadows" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=3000&pause=1000&color=B30000&center=true&vCenter=true&width=600&lines=the+grim+reaper;Freelance+Architect+%7C+Solo+Builder;Code+Forged+in+Hell" alt="Typing SVG" />
 </a>
 
 
@@ -28,7 +28,7 @@
 
 <div align="center">
 
-### 🩸 𝖌𝖗𝖎𝖒𝖔𝖎𝖗𝖊
+### 𝖌𝖗𝖎𝖒𝖔𝖎𝖗𝖊
 
 > **𝔱𝔥𝔢 𝔤𝔯𝔦𝔪 𝔯𝔢𝔞𝔭𝔢𝔯.**
 
