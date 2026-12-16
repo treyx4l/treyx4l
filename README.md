@@ -1,15 +1,17 @@
 <div align="center">
 
   <!-- REPLACE THE SRC BELOW WITH YOUR BANNER IMAGE PATH OR URL -->
-  <img src="dontquit.jpg" alt="Sxmuel Voight Banner" width="100%" />
+  <img src="dq1" alt="Sxmuel Voight Banner" width="100%" />
 
   <!-- BLOOD DRIP HEADER SVG -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8a0303&height=120§ion=header&text=Sxmuel%20Voight&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8a0303&height=120§ion=header&text=ꜱxᴍᴜᴇʟ%20ᴠᴏɪɢʜᴛ&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+   
 
   <!-- ANIMATED TYPING BIO -->
   <a href="https://portfolio-page-nu-sable.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=24&duration=3000&pause=1000&color=B30000¢er=true&vCenter=true&width=600&lines=I+am+the+%F0%9D%94%A4%F0%9D%94%AF%F0%9D%94%A6%F0%9D%94%AA+%F0%9D%94%AF%F0%9D%94%A2%F0%9D%94%9E%F0%9D%94%AD%F0%9D%94%A2%F0%9D%94%AF;Freelance+Architect+%7C+Solo+Builder;Code+Forged+in+the+Shadows" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=3000&pause=1000&color=B30000&center=true&vCenter=true&width=600&lines=I+am+the+grim+reaper;Freelance+Architect+%7C+Solo+Builder;Code+Forged+in+the+Shadows" alt="Typing SVG" />
+</a>
+
 
   <br/>
 
@@ -23,25 +25,20 @@
 
 </div>
 
-<!-- BLOOD DRIP DIVIDER -->
-<img src="https://capsule-render.vercel.app/api?type=shark&color=8a0303&height=35§ion=header" width="100%" />
 
 <div align="center">
 
-### 🩸 𝔗𝔥𝔢 ℭ𝔯𝔢𝔢𝔡
+### 🩸 𝖌𝖗𝖎𝖒𝖔𝖎𝖗𝖊
 
-> **I am the 𝔤𝔯𝔦𝔪 𝔯𝔢𝔞𝔭𝔢𝔯.**
+> **𝔱𝔥𝔢 𝔤𝔯𝔦𝔪 𝔯𝔢𝔞𝔭𝔢𝔯.**
 
 <p dir="rtl" align="center">
 <b>مُـبَـرْمِـجٌ مُـسْـتَـقِـلٌّ أَعْـمَـلُ فِـي الـظِّـلَالِ... لَا أَبْـحَـثُ عَـنْ وَظِـيـفَـةٍ وَلَا أَخْـضَـعُ لِـرَئِـيـسٍ. أَبْـنِـي الـبَـرْمَـجِـيَّـاتِ لِاسْـتِـخْـدَامِـي الـشَّـخْـصِـيِّ أَوْ لِـلْـبَـيْـعِ فِـي الـسُّـوقِ الـسَّـوْدَاءِ لِـلْـكُـودِ.</b>
 </p>
 
-<sub><i>("An independent programmer working in the shadows... Not looking for a job, bowing to no boss. I build software strictly for personal use or for sale.")</i></sub>
 
 </div>
 
-<!-- BLOOD DRIP DIVIDER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=660000&height=40§ion=header" width="100%" />
 
 ## 🗡️ Arsenal & Tech Stack
 
@@ -72,8 +69,6 @@
 
 </div>
 
-<!-- BLOOD DRIP DIVIDER -->
-<img src="https://capsule-render.vercel.app/api?type=shark&color=8a0303&height=35§ion=header" width="100%" />
 
 ## 📊 Blood & Code Metrics
 
